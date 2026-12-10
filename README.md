@@ -1,4 +1,4 @@
-# 💰 Sistem Penggajian — PT BPRS Mitra Agro Usaha
+# Sistem Penggajian
 
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
 [![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)](https://laravel.com)
@@ -10,7 +10,7 @@
 
 ---
 
-## 📸 Preview
+## Preview
 
 | | |
 |---|---|
