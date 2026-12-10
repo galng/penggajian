@@ -24,30 +24,30 @@
 
 ---
 
-## ✨ Fitur Utama
+##  Fitur Utama
 
-### 💼 Modul Penggajian
+###  Modul Penggajian
 - **Payroll Generator** — Generate gaji massal, publish, approval berjenjang
 - **Slip Gaji PDF** — Cetak slip gaji dengan template profesional
 - **Grade Gaji** — Skala gaji, komponen penghasilan/potongan, formula
 - **Salary Planning** — Perencanaan kenaikan gaji berkala
 
-### 📊 Pajak & BPJS
+###  Pajak & BPJS
 - **PPh 21 TER** — Perhitungan pajak otomatis dengan TER 2024
 - **BPJS Kesehatan & Ketenagakerjaan** — Hitung, approval, riwayat
 - **THR** — Tunjangan hari raya dengan konfigurasi fleksibel
 
-### ⏰ Kehadiran & Insentif
+###  Kehadiran & Insentif
 - **Lembur & Overtime** — Detail lembur, approval, perhitungan
 - **Insentif Produktivitas** — Absensi + insentif berbasis produktivitas
 - **Insentif Deposito** — Insentif tambahan dengan formula khusus
 
-### 👥 Manajemen Pegawai
+###  Manajemen Pegawai
 - **Data Pegawai** — CRUD lengkap dengan riwayat karir
 - **Riwayat** — Pendidikan, pelatihan, promosi, mutasi, SP, dll
 - **Mapping Grade** — Hubungkan grade dengan jabatan
 
-### 🔐 Keamanan (Hardened v4.0)
+###  Keamanan (Hardened v4.0)
 - **Offline-First** — Tidak membutuhkan Internet
 - **Argon2id + MFA** — Password hashing kuat + 2FA
 - **Session Management** — Maks 2 sesi, idle 15 menit, absolut 8 jam
@@ -55,12 +55,12 @@
 - **Geo-Fence** — Batasi approve/pay di lokasi kantor
 - **Zero Trust** — Network + Identity + Session + Role + Permission + Audit
 
-### 🛡️ 17 Role Akses
+###  17 Role Akses
 Super Admin, Direktur Utama/Operasional/Bisnis, Kepala Divisi/Cabang/Kantor Kas, Supervisor, Accounting, Finance, Auditor Internal, SPI, HRD, SDI, IT Administrator, Pegawai
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Teknologi |
 |-------|-----------|
@@ -73,7 +73,7 @@ Super Admin, Direktur Utama/Operasional/Bisnis, Kepala Divisi/Cabang/Kantor Kas,
 
 ---
 
-## 🚀 Instalasi
+##  Instalasi
 
 ### Prasyarat
 - PHP 8.2+
@@ -129,7 +129,7 @@ npm run dev
 
 ---
 
-## 📸 Screenshot Lengkap (54 Halaman)
+##  Screenshot Lengkap (54 Halaman)
 
 ### Halaman Utama (20)
 | # | Halaman | # | Halaman |
@@ -184,7 +184,7 @@ npm run dev
 
 ---
 
-## 📁 Struktur Proyek
+## Struktur Proyek
 
 ```
 penggajian/
@@ -222,7 +222,7 @@ penggajian/
 
 ---
 
-## 🔐 Keamanan
+## Keamanan
 
 ### Multi-Layer Security
 1. **Network Layer** — LAN Only, Geo-Fence, Firewall
@@ -239,7 +239,7 @@ penggajian/
 
 ---
 
-## 📄 Dokumentasi
+## Dokumentasi
 
 Dokumentasi lengkap tersedia secara lokal:
 
@@ -254,7 +254,7 @@ Dokumentasi lengkap tersedia secara lokal:
 
 ---
 
-## 📝 Lisensi
+## Lisensi
 
 ### Proprietary License — All Rights Reserved
 
@@ -274,23 +274,23 @@ Peranti lunak ini dilindungi oleh **Hak Cipta** dan **Paten** berdasarkan hukum 
 Lihat [LICENSE](LICENSE) untuk detail lengkap.
 
 > **Untuk mendapatkan lisensi resmi**, hubungi:
-> - 📧 Email: pangestugalang109@gmail.com
-> - 🐙 GitHub: [galng](https://github.com/galng)
+> -  Email: pangestugalang109@gmail.com
+> -  GitHub: [galng](https://github.com/galng)
 
 ---
 
-## 🤝 Support
+## Support
 
 | Channel | Info |
 |---------|------|
-| 📧 Email | pangestugalang109@gmail.com |
-| 🐙 GitHub | [@galng](https://github.com/galng) |
-| 🐛 Issues | [GitHub Issues](https://github.com/galng/penggajian/issues) |
-| 📖 Docs | Lihat bagian Dokumentasi |
+| Email | pangestugalang109@gmail.com |
+| GitHub | [@galng](https://github.com/galng) |
+| Issues | [GitHub Issues](https://github.com/galng/penggajian/issues) |
+| Docs | Lihat bagian Dokumentasi |
 
 ---
 
-## 📊 Statistik
+## Statistik
 
 | Metric | Value |
 |--------|-------|
@@ -304,5 +304,5 @@ Lihat [LICENSE](LICENSE) untuk detail lengkap.
 
 ---
 
-**Copyright © 2026 — Galang Pangestu — PT BPRS Mitra Agro Usaha**
+**Copyright © 2026 — Galang Pangestu — **
 **All Rights Reserved — Protected by Indonesian Copyright & Patent Law**
