@@ -30,6 +30,17 @@ frontend/.flutter-plugins-dependencies
 frontend/.metadata
 frontend/windows/flutter/ephemeral/
 
+# Dokumen sensitif (RAHASIA - JANGAN UPLOAD KE GITHUB)
+BLUEPRINT_SISTEM_PENGGAJIAN.md
+KEAMANAN_LOGIN.md
+PERENCANAAN_OTOMATISASI.md
+SOP_AUDIT_PENGGUNAAN_SISTEM.md
+TAHAPAN_EKSEKUSI.md
+UPDATE.MD
+LICENSE-ACTIVATION-TUTORIAL.md
+docs-rahasia/
+license-keys/
+
 # IDE
 .vscode/
 .idea/
