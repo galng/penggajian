@@ -1,0 +1,285 @@
+================================================================================
+                         PERJANJIAN LISENSI PERANTI LUNAK
+                      SOFTWARE LICENSE AGREEMENT (SLA)
+================================================================================
+
+Lisensi Peranti Lunak — Sistem Penggajian
+Software License — Payroll System
+PT BPRS Mitra Agro Usaha
+
+================================================================================
+                    HAK CIPTA DAN PATEN DILINDUNGI
+               COPYRIGHT AND PATENT RIGHTS RESERVED
+================================================================================
+
+Dokumen ini merupakan perjanjian lisensi yang mengikat secara hukum antara
+pemilik hak cipta ("Pemberi Lisensi") dan setiap penerima atau pengguna
+peranti lunak ini ("Penerima Lisensi").
+
+This document is a legally binding license agreement between the copyright
+holder ("Licensor") and any recipient or user of this software ("Licensee").
+
+================================================================================
+                           PASAL 1 — HAK CIPTA
+                         ARTICLE 1 — COPYRIGHT
+================================================================================
+
+1.1  Peranti lunak "Sistem Penggajian" beserta seluruh kode sumber, desain
+     antarmuka, dokumentasi, screenshot, aset grafis, dan komponen terkait
+     (selanjutnya disebut "Peranti Lunak") dilindungi oleh Hak Cipta
+     berdasarkan Undang-Undang Republik Indonesia Nomor 28 Tahun 2014
+     tentang Hak Cipta.
+
+1.2  Pemilik Hak Cipta adalah:
+
+         Nama Pemilik    : Galang Pangestu
+         Email           : pangestugalang109@gmail.com
+         GitHub          : https://github.com/galng
+         Perusahaan      : PT BPRS Mitra Agro Usaha
+         Alamat          : Jl. Raden Intan No. 158, Bandar Lampung,
+                           Lampung 35121, Indonesia
+
+1.3  Seluruh hak cipta, paten, rahasia dagang, dan hak kekayaan intelektual
+     lainnya atas Peranti Lunak ini sepenuhnya dimiliki oleh Pemberi Lisensi.
+
+     All copyright, patent, trade secret, and other intellectual property
+     rights over this Software are fully owned by the Licensor.
+
+================================================================================
+                           PASAL 2 — PATEN
+                          ARTICLE 2 — PATENT
+================================================================================
+
+2.1  Setiap metode, algoritma, proses bisnis, formula perhitungan gaji,
+     teknik keamanan, dan inovasi teknis yang terkandung dalam Peranti
+     Lunak ini dilindungi sebagai Paten berdasarkan Undang-Undang
+     Republik Indonesia Nomor 13 Tahun 2016 tentang Paten.
+
+2.2  Dilarang keras untuk:
+     a. Mendaftarkan paten atas seluruh atau sebagian dari Peranti Lunak
+        ini atas nama pihak lain;
+     b. Menggunakan, meniru, atau mereproduksi metode atau algoritma
+        tertentu dari Peranti Lunak ini tanpa izin tertulis;
+     c. Mengklaim kepemilikan atas teknologi atau inovasi yang terkandung
+        dalam Peranti Lunak ini.
+
+     It is strictly prohibited to:
+     a. Register a patent for all or part of this Software under another
+        party's name;
+     b. Use, imitate, or reproduce specific methods or algorithms from
+        this Software without written permission;
+     c. Claim ownership over technology or innovations contained in
+        this Software.
+
+================================================================================
+                       PASAL 3 — LARANGAN PERUBAHAN
+                  ARTICLE 3 — PROHIBITION OF MODIFICATION
+================================================================================
+
+3.1  Peranti Lunak ini DILARANG UNTUK DIUBAH, DIGANTI, DIEDIT, DIMODIFIKASI,
+     DIROMBAK, DISESUAIKAN, ATAU DIMANIPULASI dalam bentuk apa pun tanpa
+     izin tertulis dari Pemberi Lisensi.
+
+     This Software is PROHIBITED FROM BEING CHANGED, REPLACED, EDITED,
+     MODIFIED, RESTRUCTURED, ADAPTED, OR MANIPULATED in any form without
+     written permission from the Licensor.
+
+3.2  Larangan meliputi namun tidak terbatas pada:
+
+     a. MENGUBAH kode sumber (source code) dalam bentuk apa pun;
+     b. MENGEDIT tampilan antarmuka (UI/UX) atau desain visual;
+     c. MENGGANTI nama, logo, watermark, atau identitas perusahaan;
+     d. MENGUBAH formula perhitungan gaji, pajak, atau komponen lainnya;
+     e. MEMODIFIKASI logika keamanan, autentikasi, atau otorisasi;
+     f. MENGHAPUS atau MENONAKTIFkan hak cipta, paten, atau watermark;
+     g. MENERJEMAHKAN atau membuat turunan (derivative work);
+     h. MENYEBARKAN versi yang dimodifikasi;
+     i. MENJUAL atau mendistribusikan Peranti Lunak yang telah diubah.
+
+     Prohibitions include but are not limited to:
+
+     a. CHANGING source code in any form;
+     b. EDITING the user interface (UI/UX) or visual design;
+     c. REPLACING the name, logo, watermark, or company identity;
+     d. CHANGING salary calculation formulas, taxes, or other components;
+     e. MODIFYING security, authentication, or authorization logic;
+     f. REMOVAL or DEACTIVATION of copyright, patents, or watermarks;
+     g. TRANSLATING or creating derivative works;
+     h. DISTRIBUTING modified versions;
+     i. SELLING or distributing the modified Software.
+
+3.3  Pelanggaran terhadap Pasal 3 akan dikenakan sanksi hukum sesuai
+     dengan peraturan perundang-undangan yang berlaku.
+
+================================================================================
+                    PASAL 4 — HAK PENGGUNAAN (LISENSI)
+                   ARTICLE 4 — USAGE RIGHTS (LICENSE)
+================================================================================
+
+4.1  Pemberi Lisensi memberikan lisensi TERBATAS, NON-EKSKLUSIF, dan
+     TIDAK DAPAT DIALIHKAN untuk menggunakan Peranti Lunak ini hanya
+     untuk keperluan internal organisasi pemegang lisensi.
+
+     The Licensor grants a LIMITED, NON-EXCLUSIVE, and
+     NON-TRANSFERABLE license to use this Software only for the
+     internal purposes of the license holder organization.
+
+4.2  Hak penggunaan yang DIBERIKAN:
+
+     a. Menjalankan Peranti Lunak untuk keperluan bisnis internal;
+     b. Melihat dan menggunakan fitur yang tersedia;
+     c. Mencetak atau mengekspor data sesuai fungsionalitas;
+     d. Mengakses dokumentasi dan screenshot yang tersedia.
+
+     Granted usage rights:
+
+     a. Running the Software for internal business purposes;
+     b. Viewing and using available features;
+     c. Printing or exporting data according to functionality;
+     d. Accessing available documentation and screenshots.
+
+4.3  Hak penggunaan yang TIDAK DIBERIKAN:
+
+     a. Mengubah, mengedit, atau memodifikasi Peranti Lunak;
+     b. Mendistribusikan, menjual, atau menyewakan Peranti Lunak;
+     c. Membuat salinan untuk didistribusikan kepada pihak lain;
+     d. Membuka atau menganalisis kode sumber untuk direproduksi;
+     e. Menggunakan untuk kompetisi atau benchmarking tanpa izin;
+     f. Menghilangkan atau menyembunyikan hak cipta/paten.
+
+     Usage rights NOT granted:
+
+     a. Changing, editing, or modifying the Software;
+     b. Distributing, selling, or renting the Software;
+     c. Making copies for distribution to other parties;
+     d. Opening or analyzing source code for reproduction;
+     e. Using for competition or benchmarking without permission;
+     f. Removing or hiding copyright/patent notices.
+
+================================================================================
+                      PASAL 5 — PEMBATASAN TANGGUNG JAWAB
+                ARTICLE 5 — LIMITATION OF LIABILITY
+================================================================================
+
+5.1  Peranti Lunak ini disediakan "SEBAGAIMANA ADANYA" (AS IS) tanpa
+     jaminan apa pun, baik tersurat maupun tersirat.
+
+     This Software is provided "AS IS" without any warranty, express
+     or implied.
+
+5.2  Pemberi Lisensi tidak bertanggung jawab atas:
+
+     a. Kerugian langsung maupun tidak langsung akibat penggunaan;
+     b. Kehilangan data atau kerusakan sistem;
+     c. Gangguan operasional atau kerugian finansial;
+     d. Penggunaan di luar ketentuan lisensi ini.
+
+================================================================================
+                        PASAL 6 — JAMINAN HUKUM
+                      ARTICLE 6 — LEGAL GUARANTEE
+================================================================================
+
+6.1  Pemberi Lisensi MENJAMIN bahwa:
+
+     a. Peranti Lunak ini adalah karya orisinal miliknya;
+     b. Tidak melanggar hak cipta, paten, atau hak kekayaan intelektual
+        pihak lain;
+     c. Memiliki hak penuh untuk melisensikan Peranti Lunak ini;
+     d. Telah mendaftarkan hak cipta sesuai ketentuan undang-undang.
+
+     The Licensor GUARANTEES that:
+
+     a. This Software is its original work;
+     b. Does not infringe copyright, patent, or other intellectual
+        property rights of third parties;
+     c. Has full rights to license this Software;
+     d. Has registered copyright in accordance with legal provisions.
+
+================================================================================
+                       PASAL 7 — SANKSI PELANGGARAN
+                   ARTICLE 7 — PENALTIES FOR VIOLATION
+================================================================================
+
+7.1  Pelanggaran terhadap ketentuan lisensi ini akan dikenakan:
+
+     a. Tuntutan ganti rugi materiil dan immateriil;
+     b. Tuntutan pidana berdasarkan UU Hak Cipta dan UU Paten;
+     c. Perintah penghentian penggunaan dan penghapusan salinan;
+     d. Sanksi perdata sesuai ketentuan yang berlaku.
+
+     Violations of this license will result in:
+
+     a. Claims for material and immaterial damages;
+     b. Criminal prosecution under Copyright and Patent laws;
+     c. Orders to stop usage and delete copies;
+     d. Civil sanctions in accordance with applicable provisions.
+
+7.2  Setiap pelanggaran akan ditindaklanjuti melalui jalur hukum yang
+     berlaku di Republik Indonesia.
+
+================================================================================
+                      PASAL 8 — KERAHASIAAN
+                     ARTICLE 8 — CONFIDENTIALITY
+================================================================================
+
+8.1  Penerima Lisensi wajib menjaga kerahasiaan seluruh komponen Peranti
+     Lunak ini, termasuk namun tidak terbatas pada kode sumber, formula,
+     algoritma, dan data bisnis yang terkandung di dalamnya.
+
+8.2  Kewajiban kerahasiaan ini berlaku selama Peranti Lunak digunakan
+     dan setelah lisensi berakhir atau diakhiri.
+
+================================================================================
+                         PASAL 9 — HUKUM YANG BERLAKU
+                  ARTICLE 9 — APPLICABLE LAW
+================================================================================
+
+9.1  Perjanjian ini tunduk pada hukum Republik Indonesia.
+
+9.2  Setiap sengketa yang timbul akan diselesaikan melalui pengadilan
+     yang berwenang di Bandar Lampung, Lampung, Indonesia.
+
+================================================================================
+                        PASAL 10 — KETENTUAN AKHIR
+                     ARTICLE 10 — FINAL PROVISIONS
+================================================================================
+
+10.1 Lisensi ini berlaku sejak tanggal penerimaan Peranti Lunak dan
+     berlaku selama hak cipta dan paten masih berlaku.
+
+10.2 Perubahan terhadap lisensi ini HANYA DAPAT dilakukan oleh Pemberi
+     Lisensi secara tertulis. Setiap perubahan oleh pihak lain adalah
+     TIDAK SAH dan tidak mengikat.
+
+     Changes to this license can ONLY be made by the Licensor in
+     writing. Any changes by other parties are INVALID and binding.
+
+10.3 Jika ada ketentuan dalam lisensi ini yang dinyatakan tidak sah,
+     ketentuan lainnya tetap berlaku dan mengikat.
+
+10.4 Judul pasal hanya untuk kemudahan pembacaan dan tidak mempengaruhi
+     interpretasi isi pasal.
+
+================================================================================
+                          TANDA TANGAN
+                         SIGNATURE
+================================================================================
+
+Pemberi Lisensi (Licensor):
+
+
+_______________________________
+Galang Pangestu
+Pemilik Hak Cipta & Paten
+PT BPRS Mitra Agro Usaha
+pangestugalang109@gmail.com
+https://github.com/galng
+
+Tanggal / Date: _____________________
+
+
+================================================================================
+                    HAK CIPTA © 2026 — DILINDUNGI UNDANG-UNDANG
+                 COPYRIGHT © 2026 — PROTECTED BY LAW
+                  SEMUA HAK DIPERTAHANKAN (ALL RIGHTS RESERVED)
+================================================================================

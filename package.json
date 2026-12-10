@@ -1,14 +1,20 @@
 {
   "name": "penggajian",
   "version": "1.0.0",
-  "description": "",
+  "description": "Sistem Penggajian PT BPRS Mitra Agro Usaha",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "screenshot": "node screenshot-all.js",
+    "screenshot:missing": "node screenshot-missing.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": ["payroll", "penggajian", "sistem"],
+  "author": "Galang Pangestu",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/galng/penggajian.git"
+  },
   "dependencies": {
     "puppeteer": "^26.1.0"
   }

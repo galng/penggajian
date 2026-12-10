@@ -35,30 +35,85 @@ npm run dev
 
 Frontend berjalan di `http://localhost:3000` dan proxy `/api` ke `http://localhost:8080`.
 
-## 📸 Screenshot
+## 📸 Screenshot (54 Halaman)
 
-| Halaman | Deskripsi |
-|---------|-----------|
-| Landing Page | Halaman utama dengan overview fitur |
-| Login | Form login dengan MFA support |
-| Dashboard | Ringkasan data penggajian |
-| Gaji | Kelola data gaji pegawai |
-| Pegawai | Data master pegawai |
-| Grade Gaji | Skala dan grade gaji |
-| PPh 21 | Perhitungan pajak penghasilan |
-| THR | Tunjangan hari raya |
-| BPJS | Kelola BPJS kesehatan & ketenagakerjaan |
-| Produktivitas | Insentif produktivitas |
-| Lembur | Data lembur & overtime |
-| Insentif | Insentif tambahan |
-| Slip Gaji | Cetak slip gaji |
-| Pinjaman | Kelola pinjaman pegawai |
-| Lainnya | Pengaturan tambahan |
-| PIN Setup | Setup PIN transaksi |
-| 2FA Setup | Setup two-factor authentication |
-| Sesi | Kelola sesi aktif |
-| Audit Log | Log audit sistem |
-| Profil | Profil pengguna |
+### Halaman Utama
+| # | Halaman | Deskripsi |
+|---|---------|-----------|
+| 01 | Landing Page | Halaman utama dengan overview fitur |
+| 02 | Login | Form login dengan MFA support |
+| 03 | Dashboard | Ringkasan data penggajian |
+| 04 | Gaji | Kelola data gaji pegawai |
+| 05 | Pegawai | Data master pegawai |
+| 06 | Grade Gaji | Skala dan grade gaji |
+| 07 | PPh 21 | Perhitungan pajak penghasilan |
+| 08 | THR | Tunjangan hari raya |
+| 09 | BPJS | Kelola BPJS kesehatan & ketenagakerjaan |
+| 10 | Produktivitas | Insentif produktivitas |
+| 11 | Lembur | Data lembur & overtime |
+| 12 | Insentif | Insentif tambahan |
+| 13 | Slip Gaji | Cetak slip gaji |
+| 14 | Pinjaman | Kelola pinjaman pegawai |
+| 15 | Lainnya | Pengaturan sistem |
+| 16 | PIN Setup | Setup PIN transaksi |
+| 17 | 2FA Setup | Setup two-factor authentication |
+| 18 | Sesi | Kelola sesi aktif |
+| 19 | Audit Log | Log audit sistem |
+| 20 | Profil | Profil pengguna |
+
+### Sub-Halaman Grade Gaji
+| # | Halaman |
+|---|---------|
+| 06a | Grade Pegawai |
+| 06b | Struktur Gaji |
+| 06c | Komponen Penghasilan |
+| 06d | Komponen Potongan |
+| 06e | Formula Perhitungan |
+| 06f | Kenaikan Gaji |
+| 06g | Histori Gaji |
+| 06h | Simulasi Payroll |
+| 06i | Mapping Grade - Jabatan |
+| 06j | Benefit Pegawai |
+| 06k | Approval Gaji |
+| 06l | Salary Planning |
+| 06m | Dashboard Grade |
+
+### Sub-Halaman BPJS
+| # | Halaman |
+|---|---------|
+| 09a | Data BPJS |
+| 09b | Perhitungan BPJS |
+| 09c | Detail BPJS |
+| 09d | Export BPJS |
+| 09e | Import BPJS |
+| 09f | Approval BPJS |
+| 09g | Riwayat BPJS |
+| 09h | Setting BPJS |
+
+### Sub-Halaman Lainnya
+| # | Halaman |
+|---|---------|
+| 15a | Pengaturan Sistem |
+| 15b | Landing Page Editor |
+| 15c | Manajemen Pengguna |
+| 15d | Audit Log |
+| 15e | Hak Akses Role |
+
+### Detail Pegawai
+| # | Halaman |
+|---|---------|
+| 05a | Detail Pegawai |
+| 05b | Alamat |
+| 05c | Kepegawaian |
+| 05d | Organisasi |
+| 05e | Rekening |
+
+### Tab Lainnya
+| # | Halaman |
+|---|---------|
+| 07a | PPh 21 Setting |
+| 10a | Produktivitas Absensi |
+| 10b | Produktivitas Insentif |
 
 ## 🔐 Keamanan
 
@@ -118,6 +173,16 @@ Frontend berjalan di `http://localhost:3000` dan proxy `/api` ke `http://localho
 - [PERENCANAAN_OTOMATISASI.md](PERENCANAAN_OTOMATISASI.md) - Rencana otomatisasi
 - [TAHAPAN_EKSEKUSI.md](TAHAPAN_EKSEKUSI.md) - Tahapan eksekusi
 
-## 📝 License
+## 📝 Lisensi
 
-MIT License
+Peranti lunak ini dilindungi oleh **Hak Cipta** dan **Paten** berdasarkan
+hukum Republik Indonesia.
+
+**TIDAK BOLEH** diubah, diganti, diedit, dimodifikasi, didistribusikan,
+dijual, atau dimanipulasi dalam bentuk apa pun tanpa izin tertulis dari
+pemilik hak cipta.
+
+Lihat [LICENSE](LICENSE) untuk detail lengkap.
+
+**Copyright © 2026 — Galang Pangestu — PT BPRS Mitra Agro Usaha**
+**All Rights Reserved**
